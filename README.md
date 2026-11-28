@@ -164,6 +164,36 @@ Plans a question into sub-questions, researches each with live web search, and s
 </td>
 </tr>
 <tr>
+<td colspan="2" width="100%">
+
+### 🛡️ [redcell — Adversarial Test Harness for LLM Apps](https://github.com/Nimra3261/redcell)
+Fires real attacks at a chat LLM or an MCP server and reports what actually got through, organized by the OWASP Top 10 for LLM Applications. Excessive-agency probes are schema-driven from the target's real tool definitions and verified with planted canaries instead of guessing from error text. Found and fixed two bugs in its own evaluation logic by dogfooding it against a live server.
+
+`Security` `MCP` `OWASP LLM Top 10` `Python` `pytest`
+
+</td>
+</tr>
+<tr>
+<td colspan="2" width="100%">
+
+### 📡 [tracelens — LLM Call Tracing & Cost Observability](https://github.com/Nimra3261/tracelens)
+Wraps Anthropic/OpenAI clients to capture cost, latency, token usage and nested spans into local SQLite, with a dashboard: trend charts, spend-by-model, and a click-to-expand trace waterfall. Caught and fixed a double-counting bug in its own summary stats, with a regression test.
+
+`LLM Ops` `FastAPI` `SQLite` `Python` `pytest`
+
+</td>
+</tr>
+<tr>
+<td colspan="2" width="100%">
+
+### 🕵️ [critique-mcp — MCP Server for PR Review](https://github.com/Nimra3261/critique-mcp)
+Gives an agent the tools to actually review a pull request: lints changed Python files with ruff, flags PRs that change source without touching any test, and posts a real review back to GitHub.
+
+`MCP` `Python` `GitHub API` `pytest`
+
+</td>
+</tr>
+<tr>
 <td width="50%">
 
 ### 🎯 [HireSmart — AI Recruitment System](https://github.com/Nimra3261/HireSmart)
@@ -206,7 +236,9 @@ Real-time fruit detection and classification using YOLOv8. Full pipeline from da
 | [chroma-core/chroma](https://github.com/chroma-core/chroma) | [Fix vacuous-pass assertion in collection.config schema/EF conflict test](https://github.com/chroma-core/chroma/pull/7526) | Open |
 | [Unstructured-IO/unstructured](https://github.com/Unstructured-IO/unstructured) | [Add right-to-left reading order support to xy-cut sorting](https://github.com/Unstructured-IO/unstructured/pull/4420) | Open |
 | [weaviate/weaviate-python-client](https://github.com/weaviate/weaviate-python-client) | [Fix Sequence[Union[...]] validation only requiring one element to match](https://github.com/weaviate/weaviate-python-client/pull/2108) | ✅ Merged |
-| [qdrant/qdrant-client](https://github.com/qdrant/qdrant-client) | [Fix float precision loss in datetime_to_microseconds](https://github.com/qdrant/qdrant-client/pull/1310) | Open |
+| [qdrant/qdrant-client](https://github.com/qdrant/qdrant-client) | [Fix float precision loss in datetime_to_microseconds](https://github.com/qdrant/qdrant-client/pull/1310) | ✅ Landed in [#1417](https://github.com/qdrant/qdrant-client/pull/1417) as co-author |
+| [run-llama/llama_index](https://github.com/run-llama/llama_index) | [Fix MarkdownElementNodeParser.aget_nodes_from_node dropping HTML tables](https://github.com/run-llama/llama_index/pull/22787) | Open |
+| [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) | [Flag ambiguous DST fall-back times in the time server](https://github.com/modelcontextprotocol/servers/pull/4781) | Closed when the repo moved to maintainer-only PRs; bug tracked in [#5196](https://github.com/modelcontextprotocol/servers/issues/5196) with credit |
 | [anthropics/claude-cookbooks](https://github.com/anthropics/claude-cookbooks) | Cookbook notebook contribution (PR #790) | Open |
 
 ---
