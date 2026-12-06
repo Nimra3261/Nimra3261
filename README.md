@@ -166,6 +166,16 @@ Plans a question into sub-questions, researches each with live web search, and s
 <tr>
 <td colspan="2" width="100%">
 
+### 🇸🇦 [pdpl-guard — Saudi PII Redaction for LLM Pipelines](https://github.com/Nimra3261/pdpl-guard)
+Detects and redacts Saudi national IDs, iqama numbers, IBANs, mobile and VAT numbers in Arabic/English text before it reaches an LLM API, with stable placeholders you can restore in the model's answer. Validates checksums (Luhn, IBAN mod-97) instead of matching regex alone, handles Arabic-Indic digits with offsets preserved, and reports its own measured false-positive rate rather than hiding it. Zero dependencies.
+
+`PDPL` `Privacy` `Arabic` `LLM Guardrails` `Python` `pytest`
+
+</td>
+</tr>
+<tr>
+<td colspan="2" width="100%">
+
 ### 🛡️ [redcell — Adversarial Test Harness for LLM Apps](https://github.com/Nimra3261/redcell)
 Fires real attacks at a chat LLM or an MCP server and reports what actually got through, organized by the OWASP Top 10 for LLM Applications. Excessive-agency probes are schema-driven from the target's real tool definitions and verified with planted canaries instead of guessing from error text. Found and fixed two bugs in its own evaluation logic by dogfooding it against a live server.
 
