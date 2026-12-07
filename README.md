@@ -104,7 +104,7 @@ Embedding-based document retrieval using FAISS without LLMs, plus NLP-powered re
 
 | | Role | Company | Period |
 |--|------|---------|--------|
-| 🤖 | AI Engineer | RCM Nexus | Jul – Dec 2025 |
+| 🤖 | AI Engineer | RCM Nexus | Apr 2025 – May 2026 |
 | 🧠 | AI / ML Engineer | Biome | Jul – Oct 2025 |
 | 🔬 | AI Engineer Intern | Disruptive AI | Jun – Sep 2024 |
 
