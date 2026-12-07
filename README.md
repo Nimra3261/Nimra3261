@@ -23,7 +23,7 @@ class NimraKhalid:
     def __init__(self):
         self.name        = "Nimra Khalid"
         self.role        = "AI Engineer"
-        self.location    = "Islamabad, Pakistan 🇵🇰"
+        self.location    = "Madinah, Saudi Arabia 🇸🇦"
         self.education   = "BS Artificial Intelligence — SZABIST (CGPA: 3.68/4.0 🥈 Silver Medalist)"
         self.seeking     = "Exciting AI Engineering opportunities 🚀"
         self.focus       = ["Agentic AI", "NLP", "Computer Vision", "LLMs", "Data Pipelines"]
